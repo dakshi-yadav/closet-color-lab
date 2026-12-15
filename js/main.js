@@ -1,1 +1,0 @@
-console.log("Closet Color Lab is loaded")
