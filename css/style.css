@@ -22,6 +22,11 @@ body{
 }
 img{display: block; max-width: 100%;}
 a{color: inherit; text-decoration: none;}
+
+/* The dot means "this is a class". The name container is your choice; 
+you could call it .box or .wrapper and it would work the same. 
+container is just the name most developers use. */
+
 .container {
     width: min(1120px,92%);
     margin-inline: auto;
