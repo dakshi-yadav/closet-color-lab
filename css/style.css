@@ -31,3 +31,93 @@ container is just the name most developers use. */
     width: min(1120px,92%);
     margin-inline: auto;
 }
+
+/* ===== NAVBAR ===== */
+
+/* The full-width bar */
+.nav {
+    background: var(--cream);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* The row inside the bar : the flex parent */
+.nav .container {
+    display: flex; 
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+}
+
+/* Logo: dots+text side by side */
+.logo {
+    display: flex; 
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+/* The 3 dots */
+.logo-dots {
+    display: flex;
+    gap: 3px;
+}
+.logo-dots span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+.logo-dots span:nth-child(1) {background: var(--accent); }
+.logo-dots span:nth-child(2) {background: var(--accent-soft); }
+.logo-dots span:nth-child(3) {background: var(--sage); }
+
+/* The 4 links */
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+/* Current page link */
+.nav-links a.active {
+    color: var(--ink);
+    font-weight: 600;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 4px;
+}
+
+/* Hover: show thta links are clickable */
+.nav-links a:hover {
+    color: var(--ink);
+}
+
+/* === BUTTONS (reused on every page) === */
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 999px;
+    border: 1.5px solid var(--ink);
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+.btn-primary {
+    background: var(--ink);
+    color: var(--cream);
+}
+
+/* Menu icon: hidden on laptops, shown on phones */
+.menu-btn {
+    display: none;
+}
+
+/* Experiments */
+main h2 { margin: 32px 0 8px; font-family:  var(--font-head);}
+main p  { margin-bottom: 12px; max-width: 65ch;}
