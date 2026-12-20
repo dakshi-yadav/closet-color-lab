@@ -249,3 +249,48 @@ section.block-tight {
     color: var(--muted);
     font-size: 0.95rem;
 }
+
+/* === PALETTE OF THE WEEK BAND === */
+.band {
+    background: var(--ink);
+    color: var(--cream);
+    border-radius: 22px;
+    padding: 44px;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+    align-items: center;
+}
+.band h2 {
+    font-family: var(--font-head);
+    font-size: 2rem;
+    margin: 8px 0 10px;
+}
+.band p {
+    color: #cfc8bd;
+}
+
+/* Swatches on a darkbackground: override ONLY inside the band */
+.band .swatch {
+    border-color: #3a3631;
+    background: #2d2a26;
+}
+.band .hex {
+    color: #cfc8bd;
+}
+
+/* === FOOTER === */
+footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+footer .container {
+    display: flex;
+    justify-content: space-between;
+}
+footer a:hover {
+    color: var(--ink);
+}
+
