@@ -118,6 +118,87 @@ container is just the name most developers use. */
     display: none;
 }
 
-/* Experiments */
-main h2 { margin: 32px 0 8px; font-family:  var(--font-head);}
-main p  { margin-bottom: 12px; max-width: 65ch;}
+.hero .container {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 56px;
+    align-items: center;
+    padding: 72px 0 64px;
+}
+
+.palette {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+.hero h1 {
+    font-family: var(--font-head);
+    font-size: 3.4rem;
+    line-height: 1.08;
+    margin: 14px 0 18px;
+}
+.hero h1 em {
+    color: var(--accent);
+}
+.lead {
+    font-size: 1.1rem;
+    color: var(--muted);
+    max-width: 30rem;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+}
+.btn-ghost {
+    background: transparent;
+    color: var(--ink);
+}
+
+.hero-card {
+    background: var(--paper);
+    border-radius: 22px;
+    padding: 18px;
+    box-shadow: var(--shadow);
+}
+.hero-card img {
+    max-height: 420px;
+    object-fit: contain;
+    border-radius: 14px;
+    width: 100%;
+    background: #fff;
+}
+
+.caption {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin: 14px 4px 10px;
+}
+.swatch {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--paper);
+}
+.chip {
+    height: 54px;
+}
+.hex {
+    font-size: 0.72rem;
+    text-align: center;
+    padding: 5px 0;
+    color: var(--muted);
+    font-family: monospace;
+}
