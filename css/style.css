@@ -202,3 +202,50 @@ container is just the name most developers use. */
     color: var(--muted);
     font-family: monospace;
 }
+
+section.block {
+    padding: 64px 0 64px;
+}
+section.block-tight {
+    padding-top: 24px;
+}
+.section-head {
+    text-align: center;
+    margin-bottom: 36px;
+}
+.section-head h2 {
+    font-family: var(--font-head);
+    font-size: 2.1rem;
+    margin-top: 8px;
+}
+.steps{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+.step {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 26px;
+}
+.num {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+    margin-bottom: 14px;
+}
+.step h3 {
+    font-family: var(--font-head);
+    font-size: 1.25rem;
+    margin-bottom: 6px;
+}
+.step p {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
